@@ -62,7 +62,7 @@ PRODUCT_PACKAGES += \
 
 # Bluetooth
 PRODUCT_PACKAGES += \
-    android.hardware.bluetooth@1.1-service \
+    android.hardware.bluetooth-service.samsung \
     libbt-vendor:64
 
 PRODUCT_COPY_FILES += \
@@ -127,10 +127,6 @@ PRODUCT_PACKAGES += \
 
 # Dynamic partition
 PRODUCT_USE_DYNAMIC_PARTITIONS := true
-
-# Fastbootd
-PRODUCT_PACKAGES += \
-    fastbootd
 
 # Fingerprint
 PRODUCT_PACKAGES += \
