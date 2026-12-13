@@ -242,6 +242,10 @@ PRODUCT_CHARACTERISTICS := phone
 PRODUCT_COPY_FILES += \
     $(COMMON_PATH)/configs/public.libraries.txt:$(TARGET_COPY_OUT_VENDOR)/etc/public.libraries.txt
 
+# Compat
+PRODUCT_PACKAGES += \
+    libssl-v33
+
 # RIL
 PRODUCT_PACKAGES += \
     sehradiomanager \
@@ -344,11 +348,11 @@ PRODUCT_PACKAGES += \
     wpa_supplicant \
     hostapd_cli \
     wpa_cli \
-    android.hardware.wifi-service
+    android.hardware.wifi-service \
+    wpa_supplicant.conf
 
 PRODUCT_COPY_FILES += \
     $(COMMON_PATH)/configs/wifi/p2p_supplicant_overlay.conf:$(TARGET_COPY_OUT_VENDOR)/etc/wifi/p2p_supplicant_overlay.conf \
-    $(COMMON_PATH)/configs/wifi/wpa_supplicant.conf:$(TARGET_COPY_OUT_VENDOR)/etc/wifi/wpa_supplicant.conf \
     $(COMMON_PATH)/configs/wifi/wpa_supplicant_overlay.conf:$(TARGET_COPY_OUT_VENDOR)/etc/wifi/wpa_supplicant_overlay.conf
 
 PRODUCT_COPY_FILES += \
