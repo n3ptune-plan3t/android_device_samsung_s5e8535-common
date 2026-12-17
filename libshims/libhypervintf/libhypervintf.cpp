@@ -30,3 +30,13 @@ void hyper_checkHintExist(int) {
 
 void hyper_init(void) {
 }
+
+void hyper_acquire(HyPerToken, std::vector<int, std::allocator<int> >) {
+}
+
+void hyper_setProcName(std::string) {
+}
+
+long hyper_getSupportedFrequency(int, int) {
+    return 0;
+}
