@@ -22,7 +22,7 @@ $(call inherit-product, frameworks/native/build/phone-xhdpi-6144-dalvik-heap.mk)
 $(call inherit-product, vendor/samsung/s5e8535-common/s5e8535-common-vendor.mk)
 
 # Inherit from those products
-$(call inherit-product, $(SRC_TARGET_DIR)/product/core_64_bit.mk)
+$(call inherit-product, $(SRC_TARGET_DIR)/product/core_64_bit_only.mk)
 $(call inherit-product, $(SRC_TARGET_DIR)/product/full_base_telephony.mk)
 
 # Inherit some common Lineage stuff.
@@ -63,7 +63,7 @@ PRODUCT_PACKAGES += \
 # Bluetooth
 PRODUCT_PACKAGES += \
     android.hardware.bluetooth-service.samsung \
-    libbt-vendor:64
+    libbt-vendor
 
 PRODUCT_COPY_FILES += \
     hardware/samsung_slsi/libbt/conf/bt_did.conf:$(TARGET_COPY_OUT_VENDOR)/etc/bluetooth/bt_did.conf \
@@ -250,7 +250,8 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES += \
     sehradiomanager \
     secril_config_svc \
-    cbd
+    cbd \
+    libsec-ril
 
 $(call soong_config_set,cbd,protocol,sipc)
 
@@ -288,7 +289,8 @@ PRODUCT_SOONG_NAMESPACES += \
     hardware/samsung_slsi/scsc_wifibt/wpa_supplicant_lib \
     hardware/samsung_slsi-linaro/exynos/cpboot_v3 \
     hardware/samsung_slsi-linaro/exynos/libaudio/audiohal_comv1 \
-    hardware/samsung_slsi-linaro/exynos/libaudio/audiohal_comv1/proxy
+    hardware/samsung_slsi-linaro/exynos/libaudio/audiohal_comv1/proxy \
+    hardware/samsung_slsi-linaro/exynos/gralloc/gralloc4
 
 $(call inherit-product, hardware/samsung_slsi-linaro/config/config.mk)
 
