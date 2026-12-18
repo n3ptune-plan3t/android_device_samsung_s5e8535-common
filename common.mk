@@ -220,13 +220,18 @@ PRODUCT_PACKAGES += \
 endif
 
 # Overlays
-DEVICE_PACKAGE_OVERLAYS += $(COMMON_PATH)/overlay
-
 PRODUCT_PACKAGES += \
-    WifiOverlay \
-    NcmTetheringOverlay
-
-PRODUCT_ENFORCE_RRO_TARGETS += *
+    ApertureOverlayCommon \
+    DialerOverlayCommon \
+    FrameworkResOverlayCommon \
+    Launcher3OverlayCommon \
+    LineageSDKOverlayCommon \
+    LineageSettingsProviderOverlayCommon \
+    NcmTetheringOverlay \
+    SettingsOverlayCommon \
+    SystemUIOverlayCommon \
+    TelephonyResCommon \
+    WifiOverlay
 
 # Power
 PRODUCT_PACKAGES += \
