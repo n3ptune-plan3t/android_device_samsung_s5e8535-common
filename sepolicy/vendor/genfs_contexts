@@ -59,3 +59,28 @@ genfscon sysfs /module/scsc_bt/parameters/bluetooth_address                     
 genfscon sysfs /sys/class/timed_output/vibrator/enable                                                    u:object_r:sysfs_vibrator:s0
 genfscon sysfs /devices/virtual/timed_output/vibrator/current_temp                                        u:object_r:sysfs_vibrator:s0
 genfscon sysfs /devices/virtual/vib_info_class/vib_support_info/functions                                 u:object_r:sysfs_vibrator:s0
+
+# Thermal
+genfscon sysfs /devices/platform/samsung_mobile_device/samsung_mobile_device:battery/power_supply/battery/temp     u:object_r:sysfs_thermal:s0
+genfscon sysfs /devices/virtual/sec/sec-ap-thermistor/temperature                           u:object_r:sysfs_thermal:s0
+genfscon sysfs /devices/virtual/sec/sec-lte-thermistor/temperature                          u:object_r:sysfs_thermal:s0
+genfscon sysfs /devices/virtual/sec/sec-cp-thermistor/temperature                           u:object_r:sysfs_thermal:s0
+genfscon sysfs /devices/virtual/sec/sec-wf-thermistor/temperature                           u:object_r:sysfs_thermal:s0
+genfscon sysfs /devices/virtual/sec/sec-cf-thermistor/temperature                           u:object_r:sysfs_thermal:s0
+genfscon sysfs /devices/virtual/sec/sec-flash-thermistor/temperature                        u:object_r:sysfs_thermal:s0
+genfscon sysfs /devices/virtual/sec/sec-mmw1-thermistor/temperature                         u:object_r:sysfs_thermal:s0
+genfscon sysfs /devices/virtual/sec/sec-mmw-thermistor/temperature                          u:object_r:sysfs_thermal:s0
+genfscon sysfs /devices/virtual/sec/sec-pa-thermistor/temperature                           u:object_r:sysfs_thermal:s0
+genfscon sysfs /devices/virtual/sec/sec-nr-thermistor/temperature                           u:object_r:sysfs_thermal:s0
+genfscon sysfs /devices/virtual/sec/sec-bk-thermistor/temperature                           u:object_r:sysfs_thermal:s0
+genfscon sysfs /devices/virtual/sec/sec-lp-thermistor/temperature                           u:object_r:sysfs_thermal:s0
+genfscon sysfs /devices/virtual/sec/sec-flash-thermistor/temp_adc                           u:object_r:sysfs_thermal:s0
+genfscon sysfs /devices/virtual/sec/sec-lte-thermistor/temp_adc                             u:object_r:sysfs_thermal:s0
+genfscon sysfs /devices/virtual/sec/sec-ap-thermistor/temp_adc                              u:object_r:sysfs_thermal:s0
+genfscon sysfs /devices/virtual/sec/sec-pa-thermistor/temp_adc                              u:object_r:sysfs_thermal:s0
+genfscon sysfs /devices/virtual/sec/sec-cp-thermistor/temp_adc                              u:object_r:sysfs_thermal:s0
+genfscon sysfs /devices/virtual/sec/sec-wf-thermistor/temp_adc                              u:object_r:sysfs_thermal:s0
+genfscon sysfs /devices/virtual/sec/sec-cf-thermistor/temp_adc                              u:object_r:sysfs_thermal:s0
+genfscon sysfs /devices/virtual/sec/sec-nr-thermistor/temp_adc                              u:object_r:sysfs_thermal:s0
+genfscon sysfs /devices/virtual/sec/sec-bk-thermistor/temp_adc                              u:object_r:sysfs_thermal:s0
+genfscon sysfs /devices/virtual/sec/sec-lp-thermistor/temp_adc                              u:object_r:sysfs_thermal:s0
