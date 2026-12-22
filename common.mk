@@ -355,4 +355,4 @@ PRODUCT_COPY_FILES += \
 
 PRODUCT_CFI_INCLUDE_PATHS += hardware/samsung_slsi/scsc_wifibt/wpa_supplicant_lib
 
-PRODUCT_PACKAGES += libui_shim
+PRODUCT_PACKAGES += libui_shim.vendor
