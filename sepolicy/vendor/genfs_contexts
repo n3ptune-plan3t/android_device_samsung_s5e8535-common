@@ -84,3 +84,5 @@ genfscon sysfs /devices/virtual/sec/sec-cf-thermistor/temp_adc                  
 genfscon sysfs /devices/virtual/sec/sec-nr-thermistor/temp_adc                              u:object_r:sysfs_thermal:s0
 genfscon sysfs /devices/virtual/sec/sec-bk-thermistor/temp_adc                              u:object_r:sysfs_thermal:s0
 genfscon sysfs /devices/virtual/sec/sec-lp-thermistor/temp_adc                              u:object_r:sysfs_thermal:s0
+
+genfscon sysfs /devices/virtual/audio/amp/curr_temperature_0                              u:object_r:sysfs_thermal:s0
