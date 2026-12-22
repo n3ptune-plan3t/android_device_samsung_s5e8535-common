@@ -1781,7 +1781,6 @@ service watchdogd /system/bin/watchdogd 10 20
 # BATTERY
 on property:sys.boot_completed=1
     write /sys/class/power_supply/battery/boot_completed "1"
-    write /sys/class/sec/tsp/cmd "aot_enable,1"
     write /sys/module/sync/parameters/auto_fsync 1
 
     chown system system /sys/class/sec/tsp/input/enabled
@@ -1838,6 +1837,7 @@ on post-fs-data
 # firmware after the panel reset on screen on.
 on property:sys.boot_completed=1
     write /sys/class/sec/tsp/cmd "aot_enable,0"
+    write /sys/class/sec/tsp/enabled "2,1"
 
 on property:debug.tracing.screen_state=1
     write /sys/class/sec/tsp/cmd "aot_enable,0"
