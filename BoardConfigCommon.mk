@@ -9,7 +9,7 @@ COMMON_PATH := device/samsung/s5e8535-common
 BUILD_BROKEN_DUP_RULES := true
 
 # Inherit the proprietary files
-include vendor/samsung/s5e8535-common/BoardConfigVendor.mk
+-include vendor/samsung/s5e8535-common/BoardConfigVendor.mk
 
 # Architecture
 TARGET_ARCH := arm64
@@ -26,7 +26,7 @@ TARGET_2ND_CPU_VARIANT := cortex-a55
 
 # Audio
 $(call soong_config_set,exynos_audio,proxy_header,//$(COMMON_PATH):audio_proxy_headers)
-$(call soong_config_set,exynos_audio,sec_resampler_library,//vendor/samsung/s5e8535-common:libSamsungPostProcessConvertor)
+$(call soong_config_set,exynos_audio,sec_resampler_library,//vendor/samsung/m14x:libSamsungPostProcessConvertor)
 $(call soong_config_set_bool,exynos_audio,use_offload_effect_library,true)
 $(call soong_config_set_bool,exynos_audio,use_usb_offload,true)
 $(call soong_config_set_bool,exynos_audio,use_sec_audio_samsungrecord,true)
